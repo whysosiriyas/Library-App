@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1747960314 source:c:\users\od\documents\gta-sa\librarymanagementsystem\main.cpp
+	"LibrarySystem.cpp"
+
+1748033718 c:\users\od\documents\gta-sa\librarymanagementsystem\librarysystem.cpp
+	"LibrarySystem.h"
+	<string>
+
+1748007985 c:\users\od\documents\gta-sa\librarymanagementsystem\librarysystem.h
+	<iostream>
+	<vector>
+	<fstream>
+	<memory>
+	<sstream>
+	<limits>
+	<algorithm>
+
